@@ -79,3 +79,9 @@ Para inspecionar o banco de dados em memória, acesse:
 * **JDBC URL**: `jdbc:h2:mem:faculdadeunidb`
 * **Username**: `sa`
 * **Password**: (deixe em branco)
+
+---
+
+## 👨‍💻 Autor
+
+* **Diogo Abreu** - abreudiogo800@gmail.com
